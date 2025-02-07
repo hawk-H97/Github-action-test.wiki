@@ -9,3 +9,15 @@ In the repository create a github workflow folder and create yaml file for actio
 ## Step - 2:
 * In yaml we want to write a code for action in the format of events, jobs, runners and action.
 * Run the sample test by printing 'Hello World'.
+
+# Self-Hosted runners:
+In the action normally we use runners as ubuntu in github action. If you give as default(ubuntu) runner then it will runs on github server for processing the action.
+* Background it will send all file in repo to github server for execution as copy. Once the process is finished data will still remain in the github server.
+* We don't know whether they delete the job after the process completion. So we want to work on zero-trust method.
+* In this repository mainly focused on Self-Hosted runner that is actions will run on our machine.
+
+## Advantages:
+* 
+
+
+
