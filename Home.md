@@ -19,5 +19,13 @@ In the action normally we use runners as ubuntu in github action. If you give as
 ## Advantages:
 * 
 
+## Dependency:
+ * libicu (International Components for Unicode)
+ libicu (International Components for Unicode) is a widely used library that provides:
+ Unicode and locale support
+ Date, time, and currency formatting
+ String manipulation and collation> 
+
+
 
 
