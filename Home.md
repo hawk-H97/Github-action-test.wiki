@@ -15,6 +15,8 @@ In the action normally we use runners as ubuntu in github action. If you give as
 * Background it will send all file in repo to github server for execution as copy. Once the process is finished data will still remain in the github server.
 * We don't know whether they delete the job after the process completion. So we want to work on zero-trust method.
 * In this repository mainly focused on Self-Hosted runner that is actions will run on our machine.
+* While building self-hosted setup we can also use ephemeral runner it will clean after the action job completed. 
+* We can setup on instaling the self hosted config we want to add the line ephemeral eg: (  ./config.sh --url https://github.com/your repo --token your token  --ephemeral.
 
 ## Advantages:
 * 
